@@ -1,3 +1,3 @@
-# middleTV
+# middleTV Beta
 
-## i prefer githubs code editor so uh its temporary dw
+## so uh this is where i test features so uh rn its a new UI
